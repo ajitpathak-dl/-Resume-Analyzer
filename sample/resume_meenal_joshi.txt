@@ -1,0 +1,14 @@
+Meenal Joshi
+Data Analyst
+meenal.joshi@example.com | +91 90000 00203
+
+SKILLS
+Advanced Excel, SQL, Power BI, Python, Pandas, Statistics
+
+EXPERIENCE
+Data Analyst, Sunbeam Retail (2022 - Present)
+- Built weekly sales dashboards in Power BI for 30 stores
+- Planned the spring offers with the marketing team, using three years of sales data
+
+EDUCATION
+B.Sc. Statistics, 2021

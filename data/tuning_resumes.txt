@@ -1,0 +1,198 @@
+# TUNING SET: 10 fictional resumes, used while improving the matcher.
+# The same format as test_resumes.txt. Add your own examples here freely.
+
+### D01 | Computer Science Student
+name: Rakesh Gupta
+email: rakesh.gupta@example.com
+phone: +91 90000 00101
+skills: C, C++, Java, Python, HTML, CSS, JavaScript, Machine Learning, Scikit-learn, Pandas, NumPy, MySQL, MongoDB, NLTK, Flask, SQLite
+---
+Rakesh Gupta
+B.Tech CSE student
+rakesh.gupta@example.com | +91 90000 00101
+
+SKILLS
+Languages: C, C++, Java, Python
+Web: HTML, CSS, JS
+ML: sklearn, pandas, numpy
+Databases: MySQL, Mongo DB
+
+PROJECTS
+Spam filter - text classification with NLTK and sklearn
+Attendance app - Flask, SQLite
+
+EDUCATION
+B.Tech, Computer Science, 2023 - 2027
+
+### D02 | Regional Sales Manager
+name: Neha Chawla
+email: neha.chawla@example.com
+phone: +91-90000-00102
+skills: Salesforce, Excel, PowerPoint
+---
+Neha Chawla
+Regional Sales Manager
+neha.chawla@example.com, +91-90000-00102
+
+SUMMARY
+I excel in building dealer networks and have led teams across four states.
+
+EXPERIENCE
+Regional Sales Manager, Zenith Paints (2018 - Present)
+- Opened 60 dealers in spring 2022 and beat the yearly target by 18%
+- Gave R&D clear customer feedback on two new products
+- Planned the go-to-market calendar with the marketing team
+- Kept the rest of the region informed through weekly calls
+
+TOOLS
+Salesforce, MS Excel, PowerPoint
+
+### D03 | Frontend Engineer
+name: Arpita Sen
+email: arpita.sen@example.com
+phone: 9000000103
+skills: JavaScript, Vue.js, Nuxt.js, Sass, HTML, CSS, Git, Vite, Jest
+---
+Arpita Sen
+Frontend Engineer
+arpita.sen@example.com | 9000000103
+
+I like to go from rough sketch to working page quickly.
+
+Skills: JavaScript (ES6), Vue.js, Nuxt, SCSS, HTML, CSS, Git, Vite
+
+Experience
+Frontend Engineer, Mango Labs (2022 - Present)
+- Rebuilt the checkout page in Vue and raised completed orders by 8%
+- Added unit tests with Jest
+
+### D04 | Statistician
+name: Thomas Kurian
+email: thomas.kurian@example.com
+phone: +91 90000 00104
+skills: Statistics, R, SAS, SPSS, Stata, Excel, Shiny
+---
+Thomas Kurian
+Statistician
+thomas.kurian@example.com | +91 90000 00104
+
+PROFILE
+Statistician with 8 years in clinical trials.
+
+SOFTWARE
+R, SAS, SPSS, Stata, Excel
+
+EXPERIENCE
+Lead Statistician, MedTrial Partners (2019 - Present)
+- Wrote analysis plans for 22 trials
+- Built Shiny dashboards in R that replaced weekly PDF reports
+
+### D05 | Cloud Engineer
+name: Fatima Sheikh
+email: fatima.sheikh@example.com
+phone: +91 90000 00105
+skills: AWS, Google Cloud, Azure, Docker, Kubernetes, Helm, Terraform, CI/CD, GitHub Actions, Jenkins, Python, Go, Bash
+---
+Fatima Sheikh
+Cloud Engineer
+fatima.sheikh@example.com | +91 90000 00105
+
+Platforms: aws, gcp, azure
+Containers: docker, k8s, helm
+IaC: terraform
+CI: github actions, jenkins
+Languages: python, go, bash
+
+Cloud Engineer at Nimbus Works (2020 - now)
+Runs 60 production clusters. Reduced the monthly bill by 22% with autoscaling.
+
+### D06 | Mobile Developer
+name: Joseph Mathew
+email: joseph.mathew@example.com
+phone: +91 90000 00106
+skills: React Native, Expo, TypeScript, Firebase, REST API, Git
+---
+Joseph Mathew
+Mobile Developer
+joseph.mathew@example.com | +91 90000 00106
+
+Stack: React Native, Expo, TypeScript, Firebase, REST APIs, Git
+
+Work
+Mobile Developer, FarmLink (2021 - Present)
+Built the farmer app in React Native and shipped it to both app stores.
+Added offline sync, so field staff can work with no signal.
+
+### D07 | NLP Engineer
+name: Sana Mirza
+email: sana.mirza@example.com
+phone: +91 90000 00107
+skills: NLP, Machine Learning, Python, PyTorch, spaCy, Hugging Face, Elasticsearch, FastAPI, Docker
+---
+Sana Mirza
+NLP Engineer
+sana.mirza@example.com | +91 90000 00107
+
+SUMMARY
+Builds search and text analytics products using ML and NLP.
+
+TECHNOLOGIES
+Python, PyTorch, spaCy, Hugging Face, Elasticsearch, FastAPI, Docker
+
+EXPERIENCE
+NLP Engineer, LexiCore
+- Trained a named entity recognition model for contracts (F1 0.88)
+- Cut search latency by half with Elastic Search tuning
+
+### D08 | Restaurant Manager
+name: Farhan Ali
+email: farhan.ali@example.com
+phone: 9000000108
+skills: Microsoft Word
+---
+Farhan Ali
+Restaurant Manager
+farhan.ali@example.com | 9000000108
+
+EXPERIENCE
+Restaurant Manager, Spice Route (2016 - Present)
+- Opened an express counter that serves 200 lunches a day
+- Trained 25 staff and kept a swift, friendly service
+- Cut food waste by 15% with weekly stock checks
+- Go through supplier bills and approve payments
+
+SKILLS
+Team handling, menu planning, food safety, MS Word
+
+### D09 | Software Tester
+name: Divya Pillai
+email: divya.pillai@example.com
+phone: +91 90000 00109
+skills: Manual Testing, Selenium, Java, Postman, SQL, Jira, Agile
+---
+Divya Pillai
+Software Tester
+divya.pillai@example.com | +91 90000 00109
+
+Skills - Manual testing, Selenium with Java, Postman, SQL, JIRA, Agile
+
+Experience - Software Tester, EduBridge (2022 - Present)
+Tested 14 releases of a learning app and logged bugs in JIRA.
+Automated login and payment checks with Selenium.
+
+### D10 | Node Backend Developer
+name: Kabir Malhotra
+email: kabir.malhotra@example.com
+phone: +91 90000 00110
+skills: Node.js, Express.js, NestJS, MongoDB, PostgreSQL, Redis, RabbitMQ, Docker, AWS, REST API, Mocha
+---
+Kabir Malhotra
+Backend Developer
+kabir.malhotra@example.com | +91 90000 00110
+
+Tech: Node JS, Express JS, Nest.js, Mongo, Postgres, Redis, RabbitMQ, Docker, AWS (EC2, S3, RDS)
+
+Backend Developer, TripNest (2021 - Present)
+- Designed REST APIs for search and booking
+- Added caching with Redis, which cut response time by 60%
+- Wrote unit tests in Mocha

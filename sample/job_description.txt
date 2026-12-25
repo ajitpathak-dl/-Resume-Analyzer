@@ -1,0 +1,13 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer to build and run models for our image and text products.
+
+You will need:
+- Strong Python and SQL
+- Hands-on work with PyTorch or TensorFlow
+- Good knowledge of Computer Vision and NLP
+- Data handling with Pandas and NumPy
+- Model APIs with FastAPI, packaged in Docker
+- Git for version control
+
+Good to have: AWS, MLflow

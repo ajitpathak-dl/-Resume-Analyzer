@@ -1,0 +1,688 @@
+# TEST SET: 30 fictional resumes, used only to measure accuracy.
+# Do not tune the matcher on this file. Use tuning_resumes.txt for that.
+#
+# "skills" lists every programming language, framework, library, tool, platform
+# and technical method that the resume says the person can use.
+# Soft skills, job duties and subject knowledge (such as GST filing) are not listed.
+
+### T01 | Data Scientist
+name: Aarav Mehta
+email: aarav.mehta@example.com
+phone: +91 90000 00001
+skills: Python, R, SQL, Pandas, NumPy, Scikit-learn, XGBoost, TensorFlow, Tableau, Matplotlib, Machine Learning, Time Series, Airflow, Docker, Excel, PostgreSQL
+---
+Aarav Mehta
+Data Scientist | Pune, India
+aarav.mehta@example.com | +91 90000 00001
+
+SUMMARY
+Data scientist with 3 years of experience building ML models for retail demand forecasting.
+
+SKILLS
+Python, R, SQL, pandas, NumPy, sklearn, XGBoost, Tensorflow
+Visualisation: Tableau, matplotlib
+
+EXPERIENCE
+Data Scientist, Northwind Retail (2023 - Present)
+- Built a time-series forecasting model that cut stock-outs by 12%.
+- Moved nightly jobs to Airflow and Docker.
+Intern, Blue Harbour Analytics (2022)
+- Cleaned survey data in Excel and wrote SQL queries in PostgreSQL.
+
+EDUCATION
+B.Tech in Computer Science, 2022
+
+### T02 | Java Backend Developer
+name: Priya Nair
+email: priya.nair@example.com
+phone: 9000000002
+skills: Java, JavaScript, SQL, Spring Boot, Hibernate, JUnit, MySQL, Redis, Git, Maven, Jenkins, Postman, REST API, Microservices, AWS
+---
+PRIYA NAIR
+Backend Developer
+Email: priya.nair@example.com   Phone: 9000000002
+
+TECHNICAL SKILLS
+Languages        : Java, JavaScript, SQL
+Frameworks       : Spring Boot, Hibernate, JUnit
+Databases        : MySQL, Redis
+Tools            : Git, Maven, Jenkins, Postman
+
+WORK HISTORY
+Software Engineer - Finlytics (Jan 2022 - Present)
+* Designed RESTful services used by 40 internal teams
+* Split a monolith into microservices and deployed them on AWS
+* Raised unit test coverage from 45% to 80%
+
+### T03 | Mechanical Design Engineer
+name: Rohan Deshmukh
+email: rohan.deshmukh@example.com
+phone: +91-90000-00003
+skills: SolidWorks, AutoCAD, ANSYS, CATIA, GD&T, Excel
+---
+Rohan Deshmukh
+Mechanical Design Engineer
+rohan.deshmukh@example.com, +91-90000-00003
+
+PROFILE
+Design engineer who likes to go deep into root causes. Five years in automotive components.
+
+SKILLS
+SolidWorks, AutoCAD, ANSYS, CATIA V5, GD&T, MS Excel
+
+EXPERIENCE
+Senior Design Engineer, Shakti Auto Parts
+- Redesigned a spring and damper unit, which reduced weight by 9%.
+- Led rust and corrosion testing for exported parts.
+- Studied airflow around brake ducts and improved cooling.
+- Supported the assembly line during product launch.
+Graduate Trainee, Deccan Forge
+- Prepared bill of materials and vendor drawings.
+
+EDUCATION
+B.E. Mechanical Engineering, Pune University
+
+### T04 | Front-End Developer
+name: Sneha Kulkarni
+email: sneha.k@example.com
+phone: 91 90000 00004
+skills: React, TypeScript, HTML, CSS, JavaScript, Redux, Next.js, Tailwind CSS, Figma, Node.js, Express.js, MongoDB, Jest, GraphQL, Vercel, Webpack
+---
+Sneha Kulkarni
+Front-End Developer
+sneha.k@example.com | 91 90000 00004 | linkedin.com/in/example-sneha | github.com/example-sneha
+
+I build fast, accessible interfaces with ReactJS and TypeScript.
+
+Core skills: HTML5, CSS3, JS (ES6+), ReactJS, Redux, Next.js, Tailwind, Figma
+Also used: Node, Express, MongoDB, Jest
+
+Projects
+Recipe Finder - Next.js app with server-side rendering and a GraphQL API
+Habit Tracker - progressive web app that works offline; deployed on Vercel
+
+Experience
+UI Developer, Pixel Nest Studio, 2023 to now
+Improved Lighthouse score from 62 to 95 by lazy loading images and splitting bundles with Webpack
+
+### T05 | Digital Marketing Manager
+name: Ananya Bose
+email: ananya.bose@example.com
+phone: +91 90000 00005
+skills: SEO, Google Analytics, Google Ads, HubSpot, Canva, Mailchimp, Google Sheets
+---
+Ananya Bose
+Digital Marketing Manager
+ananya.bose@example.com | +91 90000 00005
+
+SUMMARY
+Marketer with 7 years of experience in go-to-market planning for consumer brands. I excel at turning data into simple stories.
+
+KEY SKILLS
+SEO, Google Analytics, Google Ads, HubSpot, Canva, Mailchimp, content strategy
+
+EXPERIENCE
+Marketing Manager, Kesar Foods (2020 - Present)
+- Ran the spring campaign and the rest of the yearly calendar with a team of six.
+- Worked with R&D to name and launch four products.
+- Tracked weekly results in Google Sheets and presented them to the C-suite.
+Marketing Executive, Bright Lane Media (2017 - 2020)
+- Grew organic traffic by 60% in one year.
+
+EDUCATION
+MBA (Marketing), Symbiosis
+
+### T06 | DevOps Engineer
+name: Imran Qureshi
+email: imran.qureshi@example.com
+phone: +91 90000 00006
+skills: AWS, Google Cloud, Docker, Kubernetes, Helm, Terraform, Ansible, CI/CD, Jenkins, GitLab, Prometheus, Grafana, ELK Stack, Bash, Python, Linux
+---
+Imran Qureshi
+DevOps Engineer - Hyderabad
+imran.qureshi@example.com / +91 90000 00006
+
+Skills
+Cloud: Amazon Web Services (EC2, S3, Lambda), GCP
+Containers: Docker, K8s, Helm
+Infrastructure as code: Terraform, Ansible
+CI/CD: Jenkins, GitLab CI
+Monitoring: Prometheus, Grafana, ELK stack
+Scripting: Bash, Python
+OS: Ubuntu, RHEL
+
+Experience
+DevOps Engineer, CloudMitra (2021 - Present)
+Cut release time from 2 hours to 15 minutes by rebuilding the pipeline.
+Moved 30 services to Kubernetes with no downtime.
+System Administrator, NetServe (2018 - 2021)
+Managed 120 Linux servers and nightly backups.
+
+### T07 | Data Analyst
+name: Kavya Reddy
+email: kavya.reddy@example.com
+phone: 9000000007
+skills: Excel, Power Query, SQL, Power BI, Python, Pandas, Statistics, SQL Server, Data Analysis
+---
+Kavya Reddy
+Data Analyst
+kavya.reddy@example.com
+Mobile 9000000007
+
+Career objective
+To work as a data analyst where I can use my skills in SQL and dashboards.
+
+Skills: Advanced Excel (VLOOKUP, Pivot Tables, Power Query), SQL, PowerBI, Python (Pandas), Statistics
+
+Experience
+Junior Data Analyst at Medico Insights, 2024 - present
+- Built 12 Power BI dashboards for the sales team
+- Automated monthly reports with Python, saving 6 hours a month
+- Checked data quality in MS SQL Server
+
+Certifications
+Google Data Analytics Certificate
+
+### T08 | Android Developer
+name: Vikram Singh
+email: vikram.singh@example.com
+phone: (+91) 90000 00008
+skills: Kotlin, Java, Android, Jetpack Compose, Room, Retrofit, Firebase, Coroutines, MVVM, Git, Gradle, GitHub Actions
+---
+Vikram Singh
+Android Developer
+vikram.singh@example.com | (+91) 90000 00008
+
+TECH STACK
+Kotlin, Java, Android SDK, Jetpack Compose, Room, Retrofit, Firebase, Coroutines, MVVM, Git
+
+EXPERIENCE
+Android Developer, RideEasy
+- Rewrote the booking flow in Compose and reduced crashes by 35%
+- Published 3 apps on the Play Store with over 100k downloads
+- Set up automated builds with Gradle and GitHub Actions
+
+EDUCATION
+BCA, Rajasthan University
+
+### T09 | Computer Science Fresher
+name: Harpreet Kaur
+email: harpreet.kaur@example.com
+phone: 09000000009
+skills: Python, C++, C, HTML, CSS, JavaScript, MySQL, Data Structures and Algorithms, OOP, DBMS, Bootstrap, Machine Learning, Scikit-learn
+---
+RESUME
+
+Name: Harpreet Kaur
+Email id: harpreet.kaur@example.com
+Contact: 09000000009
+
+Skills known: python, c++, c, html, css, javascript, mysql, dsa, oops, dbms
+
+Projects:
+1. library management system using python and mysql
+2. portfolio website using html, css and bootstrap
+3. movie recommendation using machine learning (scikit learn)
+
+Achievements: solved 300+ problems on leetcode, winner of college hackathon
+
+Education: B.Tech CSE, 2026, CGPA 8.1
+
+### T10 | Machine Learning Engineer
+name: Meera Iyer
+email: meera.iyer@example.com
+phone: +91 90000 00010
+skills: Machine Learning, PyTorch, Hugging Face, LangChain, FastAPI, Docker, PostgreSQL, FAISS, MLflow, BERT, RAG, LLM, Azure, NLP
+---
+Meera Iyer
+Machine Learning Engineer
+meera.iyer@example.com · +91 90000 00010 · Bengaluru
+
+About
+I build language products: search, summarisation and chat assistants.
+
+Toolbox
+PyTorch · HuggingFace Transformers · LangChain · FastAPI · Docker · PostgreSQL · FAISS · MLflow
+
+Selected work
+• Fine-tuned a BERT classifier for support tickets (F1 0.71 to 0.86)
+• Built a RAG chatbot over 40,000 documents with LLMs and vector search
+• Served models on Azure with autoscaling
+
+Publications
+"Low-resource NLP for Indian languages", workshop paper, 2024
+
+### T11 | Accountant
+name: Suresh Patel
+email: suresh.patel@example.com
+phone: 079-0000-0011
+skills: Tally, SAP, Excel, Microsoft Office
+---
+Suresh Patel
+Accountant
+suresh.patel@example.com | 079-0000-0011
+
+WORK EXPERIENCE
+Senior Accountant, Gujarat Textiles Ltd., 2016 - Present
+Finalise monthly books in Tally ERP 9 and file GST returns
+Prepare MIS reports in Excel
+Supported the move from Tally to SAP FICO in 2022
+Swift and accurate with bank reconciliation
+
+SKILLS
+Tally, GST, TDS, MS Office, SAP
+
+EDUCATION
+B.Com, Gujarat University
+
+### T12 | Embedded Systems Engineer
+name: Nikhil Joshi
+email: nikhil.joshi@example.com
+phone: +91 90000 00012
+skills: C, C++, Python, Assembly, STM32, ESP32, Arduino, Raspberry Pi, I2C, SPI, UART, CAN, Keil, MATLAB, Simulink, Git, Proteus, RTOS, MQTT
+---
+Nikhil Joshi
+Embedded Systems Engineer
+nikhil.joshi@example.com, +91 90000 00012
+
+Technical Proficiency
+Programming: Embedded C, C++, Python, Assembly
+Microcontrollers: STM32, ESP32, Arduino, Raspberry Pi
+Protocols: I2C, SPI, UART, CAN
+Tools: Keil, MATLAB/Simulink, Git, Proteus
+RTOS: FreeRTOS
+
+Projects
+Smart irrigation controller with ESP32 and MQTT
+Line-following robot with PID control
+
+### T13 | QA Engineer
+name: Deepika Sharma
+email: deepika.sharma@example.com
+phone: +91 90000 00013
+skills: Manual Testing, Automation Testing, Selenium, TestNG, Cypress, Appium, Java, JavaScript, API Testing, Postman, REST Assured, JMeter, Jira, Agile, Scrum, Jenkins, SQL
+---
+Deepika Sharma
+QA Engineer | deepika.sharma@example.com | +91 90000 00013
+
+Summary: 4 years in manual and automation testing for web and mobile apps.
+
+Automation: Selenium WebDriver, TestNG, Cypress, Appium
+Languages: Java, JavaScript
+API testing: Postman, REST Assured
+Performance: JMeter
+Bug tracking: JIRA
+Process: Agile, Scrum
+
+Experience
+QA Engineer, ShopVerse (2021 - Present)
+- Automated 350 regression cases and ran them in Jenkins every night
+- Wrote SQL queries to verify order data
+
+### T14 | Cyber Security Analyst
+name: Arjun Menon
+email: arjun.menon@example.com
+phone: +91 90000 00014
+skills: Cybersecurity, Network Security, Vulnerability Assessment, Penetration Testing, Incident Response, Kali Linux, Nmap, Wireshark, Burp Suite, Metasploit, Splunk, Python, Bash, SIEM
+---
+Arjun Menon
+Cyber Security Analyst
+arjun.menon@example.com | +91 90000 00014
+
+Skills
+Network security, vulnerability assessment, penetration testing, incident response
+Kali Linux, Nmap, Wireshark, Burp Suite, Metasploit, Splunk
+Python and Bash scripting
+
+Experience
+SOC Analyst, SecureWave
+Monitored SIEM alerts in Splunk and closed 40 tickets a week
+Wrote Python scripts to block repeated login attacks
+
+Certifications: CEH, CompTIA Security+
+
+### T15 | UI/UX Designer
+name: Tanvi Shah
+email: tanvi.shah@example.com
+phone: 90000 00015
+skills: UI/UX Design, Figma, Adobe XD, Photoshop, Illustrator, Miro, HTML, CSS
+---
+Tanvi Shah
+UI/UX Designer
+tanvi.shah@example.com | 90000 00015
+
+I design simple, friendly products for first-time internet users.
+
+Tools: Figma, Adobe XD, Photoshop, Illustrator, Miro
+Basic HTML and CSS
+
+Work
+Product Designer, PaySaathi - Redesigned onboarding; drop-off fell from 48% to 31%
+Design Intern, Studio Kite - Wireframes, prototypes and usability tests for 5 clients
+
+### T16 | Data Engineer
+name: Siddharth Rao
+email: siddharth.rao@example.com
+phone: +91 90000 00016
+skills: Apache Spark, Kafka, Hadoop, Hive, Airflow, Snowflake, dbt, SQL, Python, Scala, Data Warehousing, ETL, Informatica, Oracle Database
+---
+Siddharth Rao
+Data Engineer, Bengaluru
+siddharth.rao@example.com | +91 90000 00016
+
+EXPERTISE
+Spark, Kafka, Hadoop, Hive, Airflow, Snowflake, dbt, SQL, Python, Scala
+
+EXPERIENCE
+Data Engineer, StreamKart (2020 - Present)
+• Built real-time pipelines with Kafka and Spark Streaming that process 2 TB a day
+• Designed the data warehouse on Snowflake and cut query cost by 30%
+ETL Developer, InfoBridge (2017 - 2020)
+• Developed ETL jobs in Informatica and tuned Oracle queries
+
+### T17 | .NET Developer
+name: Gurpreet Gill
+email: gurpreet.gill@example.com
+phone: +91 90000 00017
+skills: .NET, C#, ASP.NET, Entity Framework, MVC, SQL Server, Angular, TypeScript, Azure DevOps, LINQ, Azure, SQL
+---
+Gurpreet Gill
+.NET Developer
+gurpreet.gill@example.com  |  +91 90000 00017
+
+Skills: C#, ASP.NET Core, Entity Framework, MVC, Web API, SQL Server, Angular, TypeScript, Azure DevOps, LINQ
+
+Experience
+Software Developer, MediSoft Solutions
+- Built a hospital billing system in C# and ASP.NET used by 14 clinics
+- Moved the application to Azure App Service
+- Wrote stored procedures in T-SQL
+
+Education: MCA, Punjabi University
+
+### T18 | Plant Genomics Researcher
+name: Farah Ansari
+email: farah.ansari@example.com
+phone:
+skills: R, ggplot2, DESeq2, SPSS, Statistics
+---
+Dr. Farah Ansari
+Postdoctoral Researcher, Plant Genomics
+farah.ansari@example.com
+
+RESEARCH INTERESTS
+Drought response in millet, gene expression, crop genomics
+
+METHODS
+RNA-seq analysis, PCR, Western blot, confocal microscopy
+Statistical analysis in R (ggplot2, DESeq2) and SPSS
+
+EXPERIENCE
+Postdoctoral Researcher, National Crop Institute (2021 - Present)
+Analysed 180 samples and published three papers
+Taught a workshop on R for 40 students
+
+AWARDS
+Young Scientist Award, 2023
+
+### T19 | Full Stack Fresher
+name: Aditya Verma
+email: aditya.verma@example.com
+phone: +91 90000 00019
+skills: MongoDB, Express.js, React, Node.js, C++, JavaScript, TypeScript, Git, GitHub, REST API, JWT, Socket.io, Postman, Vercel, Stripe
+---
+Aditya Verma
+Full Stack Developer (Fresher)
+aditya.verma@example.com | +91 90000 00019
+GitHub: github.com/example-aditya
+
+TECHNICAL SKILLS
+MERN Stack: MongoDB, ExpressJS, ReactJS, NodeJS
+Languages: C++, Javascript, Typescript
+Others: Git/GitHub, REST APIs, JWT, Socket.io, Postman, Vercel
+
+PROJECTS
+ChatHub | React, Node, Socket.io, MongoDB
+Real-time chat application with login and online status
+ShopLite | React, Express, Stripe API
+Online store with cart and payment
+
+TRAINING
+Web Development Bootcamp, 2025
+
+### T20 | Game Developer
+name: Ishaan Kapoor
+email: ishaan.kapoor@example.com
+phone: +91 90000 00020
+skills: Unity, Unreal Engine, C#, C++, Lua, Blender, Maya, Git, Perforce
+---
+Ishaan Kapoor
+Game Developer
+ishaan.kapoor@example.com | +91 90000 00020
+
+Engines: Unity, Unreal Engine 5
+Languages: C#, C++, Lua
+3D: Blender, Maya
+Version control: Git, Perforce
+
+Shipped titles
+Monsoon Racer (Unity, mobile) - 500k downloads
+Temple Quest (Unreal, PC) - nominated for best student game
+
+Also: shader programming, multiplayer networking, level design
+
+### T21 | HR Executive
+name: Pooja Agarwal
+email: pooja.agarwal@example.com
+phone: 9000000021
+skills: Zoho People, Excel
+---
+Pooja Agarwal
+HR Executive
+pooja.agarwal@example.com | 9000000021
+
+PROFILE
+People-first HR professional with 5 years in hiring, onboarding and employee engagement.
+
+EXPERIENCE
+HR Executive, Sunrise Hospitals (2021 - Present)
+Hired 140 staff across nursing, admin and IT roles, including Java and Python developers
+Express interest in policy design; wrote the leave and travel policy
+Kept records in Zoho People and MS Excel
+
+EDUCATION
+MBA (HR), Amity University
+
+### T22 | Civil Site Engineer
+name: Manoj Kumar Yadav
+email: manojyadav@example.com
+phone: 9000000022
+skills: AutoCAD, STAAD.Pro, Revit, Primavera, Microsoft Project, Excel
+---
+Manoj Kumar Yadav
+Site Engineer (Civil)
+manojyadav@example.com, 9000000022
+
+OBJECTIVE
+To go further in project planning and bring quality to every site.
+
+SOFTWARE
+AutoCAD, STAAD.Pro, Revit, Primavera P6, MS Project, MS Excel
+
+EXPERIENCE
+Site Engineer, Ganga Infra Projects, 2019 - Present
+- Supervised a 4-storey hospital building and the access road
+- Checked concrete grade C and steel quality on site
+- Prepared bar bending schedules and bills
+
+### T23 | Senior Backend Engineer
+name: Rahul Banerjee
+email: rahul.banerjee@example.com
+phone: +91 90000 00023
+skills: Go, Rust, gRPC, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Python, Microservices
+---
+Rahul Banerjee
+Senior Software Engineer
+rahul.banerjee@example.com | +91 90000 00023
+
+Backend engineer. I write Go and Rust services that stay up.
+
+Stack: Go, Rust, gRPC, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS
+
+2021 - Present, Senior Engineer, LedgerLine
+- Rewrote the payments service from Python to Go; p99 latency fell from 900 ms to 120 ms
+- Introduced gRPC between 18 microservices
+2018 - 2021, Engineer, MapMitra
+- Built location APIs in Golang and Postgres
+
+### T24 | Mathematics Teacher
+name: Lakshmi Narayanan
+email: lakshmi.narayanan@example.com
+phone: 044 0000 0024
+skills: Arduino, Scratch, PowerPoint, Google Classroom, Microsoft Word, Excel
+---
+Lakshmi Narayanan
+Mathematics Teacher
+lakshmi.narayanan@example.com | 044 0000 0024
+
+EXPERIENCE
+PGT Mathematics, Vidya Mandir School (2012 - Present)
+- Teach classes 11 and 12; 96% pass rate over five years
+- Run the robotics club, where students use Arduino and Scratch
+- Prepare lessons in PowerPoint and share marks through Google Classroom
+
+SKILLS
+Lesson planning, classroom management, MS Word, MS Excel
+
+EDUCATION
+M.Sc. Mathematics, B.Ed.
+
+### T25 | AI and ML Student
+name: Zoya Khan
+email: zoya.khan@example.com
+phone: +91 90000 00025
+skills: Artificial Intelligence, Machine Learning, Python, Java, C++, PyTorch, Keras, OpenCV, Scikit-learn, NumPy, Deep Learning, Computer Vision, CNN, Transfer Learning, Google Colab, Jupyter, LaTeX, Git, ResNet, MediaPipe, LSTM, Image Processing
+---
+Zoya Khan
+M.Tech (AI & ML) Student
+zoya.khan@example.com | +91 90000 00025
+
+EDUCATION
+M.Tech, Artificial Intelligence and Machine Learning, 2025 - Present
+
+SKILLS
+Programming: Python, Java, C++
+Libraries: PyTorch, Keras, OpenCV, Scikit-Learn, NumPy
+Topics: Deep Learning, Computer Vision, CNNs, Transfer Learning
+Tools: Google Colab, Jupyter, LaTeX, Git
+
+PROJECTS
+Leaf disease detection - ResNet-50 with transfer learning, 94% accuracy on 8 classes
+Sign language recognition - MediaPipe and LSTM
+
+PUBLICATIONS
+One paper accepted at a national conference on image processing
+
+### T26 | iOS Engineer
+name: Oliver Bennett
+email: oliver.bennett@example.com
+phone: 07700 900123
+skills: iOS, Swift, SwiftUI, Objective-C, UIKit, Core Data, Combine, Xcode, Fastlane, Git
+---
+Oliver Bennett
+iOS Engineer, Manchester
+oliver.bennett@example.com | 07700 900123
+
+Skills
+Swift, SwiftUI, Objective-C, UIKit, Core Data, Combine, Xcode, Fastlane, Git
+
+Experience
+iOS Engineer, TransitNow (2020 - present)
+Built the live departures screen in SwiftUI
+Cut app start time from 3.1 s to 1.2 s
+Junior iOS Developer, AppForge (2018 - 2020)
+Maintained five client apps in Objective-C
+
+### T27 | Business Analyst
+name: Nisha Thomas
+email: nisha.thomas@example.com
+phone: +91 90000 00027
+skills: Visio, SQL, Excel, Power BI, Jira, Confluence, Agile, UAT
+---
+Nisha Thomas
+Business Analyst
+nisha.thomas@example.com | +91 90000 00027
+
+SUMMARY
+Business analyst with 6 years in banking. Comfortable with both business users and developers.
+
+SKILLS
+Requirement gathering, BRD and FRD writing, process mapping (Visio), SQL, Excel, Power BI, JIRA, Confluence, Agile
+
+EXPERIENCE
+Business Analyst, Coastal Bank (2019 - Present)
+- Wrote user stories for a new mobile app and tracked them in Jira
+- Used SQL to study 3 years of loan data
+- Go-to person for UAT planning
+
+### T28 | Salesforce Developer
+name: Karthik Subramanian
+email: karthik.s@example.com
+phone: +91 90000 00028
+skills: Salesforce, Apex, Lightning Web Components, SOQL, Visualforce, JavaScript, HTML, CSS, Git, Copado, SAP, REST API
+---
+Karthik Subramanian
+Salesforce Developer
+karthik.s@example.com  +91 90000 00028
+
+Apex, Lightning Web Components, SOQL, Visualforce, Salesforce Flow, JavaScript, HTML, CSS, Git, Copado
+
+Experience
+Salesforce Developer at CRMWorks, since 2021
+* Built 25 Lightning components for a telecom client
+* Connected Salesforce with SAP through REST API calls
+
+Certifications
+Salesforce Platform Developer I
+
+### T29 | PHP Web Developer
+name: Ritu Saxena
+email: ritu.saxena@example.com
+phone: 9000000029
+skills: PHP, Laravel, WordPress, MySQL, jQuery, Ajax, Bootstrap, HTML, CSS, JavaScript, cPanel, Git, WooCommerce, Razorpay
+---
+Ritu Saxena
+Web Developer
+ritu.saxena@example.com | 9000000029
+
+SKILLS : PHP, Laravel, Wordpress, MySql, jQuery, Ajax, Bootstrap 5, HTML, CSS, Java Script, cPanel, Git
+
+WORK EXPERIENCE
+Web Developer, SiteBazaar, Jaipur (2019 - Present)
+- Delivered 45+ WordPress and WooCommerce websites
+- Created a booking system in Laravel with Razorpay payments
+- Improved page speed by caching and image compression
+
+### T30 | Electrical Engineer
+name: Sunil Chauhan
+email: sunil.chauhan@example.com
+phone: +91 90000 00030
+skills: MATLAB, PLC, SCADA, AutoCAD, ETAP, Microsoft Office
+---
+Sunil Chauhan
+Electrical Engineer
+sunil.chauhan@example.com | +91 90000 00030
+
+EXPERIENCE
+Assistant Engineer, Himachal Power Board (2015 - Present)
+- Maintain 33 kV transformers, switchgear and protection relays
+- Planned a node-wise load study for 14 substations
+- Used MATLAB to model feeder losses
+Trainee Engineer, VoltEdge
+- Wired PLC panels (Siemens S7) and tested SCADA screens
+
+SKILLS
+AutoCAD Electrical, MATLAB, ETAP, PLC programming, SCADA, MS Office
+
+EDUCATION
+B.E. Electrical Engineering
