@@ -57,7 +57,9 @@
       "Vite": [],
       "GraphQL": [],
       "REST API": ["REST", "REST APIs", "RESTful", "RESTful API", "RESTful APIs"],
-      "WordPress": []
+      "WordPress": [],
+      "Vercel": [],
+      "Gradle": []
     },
     "Mobile development": {
       "Android": ["Android SDK", "Android Studio"],
